@@ -714,3 +714,4 @@ export function validateBackupJson(rawText: string): {
     return { valid: false, error: 'Unable to parse JSON. Please select a valid InvoiceCraft backup file.' };
   }
 }
+// PR #029: feat(state): add core definitions & types in storage.ts [part 1/6]
