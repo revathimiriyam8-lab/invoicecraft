@@ -449,3 +449,4 @@ export function formatDocumentNumber(prefix: string, seq: number, year = new Dat
   const cleanPrefix = (prefix || 'INV').replace(/-+$/, '');
   return `${cleanPrefix}-${year}-${String(seq).padStart(3, '0')}`;
 }
+// PR #019: feat(engine): add core definitions & types in calculations.ts [part 1/4]
