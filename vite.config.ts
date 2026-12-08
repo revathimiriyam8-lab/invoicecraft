@@ -43,3 +43,4 @@ export default defineConfig(() => {
   };
 });
 // PR #013: chore(config): add core definitions & types in vite.config.ts [part 1/2]
+// PR #014: chore(config): add primary logic & state handlers in vite.config.ts [part 2/2]
