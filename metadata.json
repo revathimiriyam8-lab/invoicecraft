@@ -1,0 +1,6 @@
+{
+  "name": "InvoiceCraft",
+  "description": "Professional invoicing, billing, quotation, expense, and financial document management application for freelancers, consultants, and small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
