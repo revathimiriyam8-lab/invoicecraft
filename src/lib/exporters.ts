@@ -820,3 +820,4 @@ export function exportQuotationToPdf(
 // PR #024: feat(engine): add primary logic & state handlers in exporters.ts [part 2/6]
 // PR #025: feat(engine): add edge cases, helpers & integration in exporters.ts [part 3/6]
 // PR #026: feat(engine): add UI bindings & interactions in exporters.ts [part 4/6]
+// PR #027: feat(engine): add advanced features & exports in exporters.ts [part 5/6]
