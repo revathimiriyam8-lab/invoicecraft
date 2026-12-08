@@ -240,3 +240,4 @@ export interface InvoiceFinancials {
   daysOverdue: number;
 }
 // PR #017: feat(types): add core definitions & types in types.ts [part 1/2]
+// PR #018: feat(types): add primary logic & state handlers in types.ts [part 2/2]
