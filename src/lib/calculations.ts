@@ -450,3 +450,4 @@ export function formatDocumentNumber(prefix: string, seq: number, year = new Dat
   return `${cleanPrefix}-${year}-${String(seq).padStart(3, '0')}`;
 }
 // PR #019: feat(engine): add core definitions & types in calculations.ts [part 1/4]
+// PR #020: feat(engine): add primary logic & state handlers in calculations.ts [part 2/4]
