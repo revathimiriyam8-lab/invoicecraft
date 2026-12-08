@@ -239,3 +239,4 @@ export interface InvoiceFinancials {
   computedStatus: ComputedInvoiceStatus;
   daysOverdue: number;
 }
+// PR #017: feat(types): add core definitions & types in types.ts [part 1/2]
