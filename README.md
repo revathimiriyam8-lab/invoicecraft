@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/bf3e1489-f3bf-4a81-a578-17af7
 3. Run the app:
    `npm run dev`
 <!-- PR #003: chore(config): add core definitions & types in README.md [part 1/2] -->
+<!-- PR #004: chore(config): add primary logic & state handlers in README.md [part 2/2] -->
