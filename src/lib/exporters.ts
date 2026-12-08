@@ -816,3 +816,4 @@ export function exportQuotationToPdf(
     extraTermsTitle: 'Terms & Validity',
   });
 }
+// PR #023: feat(engine): add core definitions & types in exporters.ts [part 1/6]
