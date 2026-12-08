@@ -451,3 +451,4 @@ export function formatDocumentNumber(prefix: string, seq: number, year = new Dat
 }
 // PR #019: feat(engine): add core definitions & types in calculations.ts [part 1/4]
 // PR #020: feat(engine): add primary logic & state handlers in calculations.ts [part 2/4]
+// PR #021: feat(engine): add edge cases, helpers & integration in calculations.ts [part 3/4]
