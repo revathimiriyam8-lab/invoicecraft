@@ -7,3 +7,4 @@ coverage/
 .env*
 !.env.example
 # PR #001: chore(config): add core definitions & types in .gitignore [part 1/2]
+# PR #002: chore(config): add primary logic & state handlers in .gitignore [part 2/2]
