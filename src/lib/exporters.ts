@@ -817,3 +817,4 @@ export function exportQuotationToPdf(
   });
 }
 // PR #023: feat(engine): add core definitions & types in exporters.ts [part 1/6]
+// PR #024: feat(engine): add primary logic & state handlers in exporters.ts [part 2/6]
