@@ -479,3 +479,4 @@ export const DocumentPreview: React.FC<DocumentPreviewProps> = ({
     </article>
   );
 };
+// PR #060: feat(workspace): add core definitions & types in DocumentPreview.tsx [part 1/4]
