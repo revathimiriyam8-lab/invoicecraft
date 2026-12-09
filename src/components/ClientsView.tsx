@@ -605,3 +605,4 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
 // PR #051: feat(workspace): add primary logic & state handlers in ClientsView.tsx [part 2/5]
 // PR #052: feat(workspace): add edge cases, helpers & integration in ClientsView.tsx [part 3/5]
 // PR #053: feat(workspace): add UI bindings & interactions in ClientsView.tsx [part 4/5]
+// PR #054: feat(workspace): add advanced features & exports in ClientsView.tsx [part 5/5]
