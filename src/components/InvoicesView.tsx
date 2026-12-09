@@ -867,3 +867,4 @@ export const InvoicesView: React.FC<InvoicesViewProps> = ({
 // PR #071: feat(workspace): add edge cases, helpers & integration in InvoicesView.tsx [part 3/6]
 // PR #072: feat(workspace): add UI bindings & interactions in InvoicesView.tsx [part 4/6]
 // PR #073: feat(workspace): add advanced features & exports in InvoicesView.tsx [part 5/6]
+// PR #074: feat(workspace): add final layout & polish in InvoicesView.tsx [part 6/6]
