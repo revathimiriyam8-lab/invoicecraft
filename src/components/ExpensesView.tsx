@@ -653,3 +653,4 @@ export const ExpensesView: React.FC<ExpensesViewProps> = ({
 // PR #064: feat(workspace): add core definitions & types in ExpensesView.tsx [part 1/5]
 // PR #065: feat(workspace): add primary logic & state handlers in ExpensesView.tsx [part 2/5]
 // PR #066: feat(workspace): add edge cases, helpers & integration in ExpensesView.tsx [part 3/5]
+// PR #067: feat(workspace): add UI bindings & interactions in ExpensesView.tsx [part 4/5]
