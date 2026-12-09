@@ -617,3 +617,4 @@ export default function App() {
     </div>
   );
 }
+// PR #095: feat(app): add core definitions & types in App.tsx [part 1/5]
