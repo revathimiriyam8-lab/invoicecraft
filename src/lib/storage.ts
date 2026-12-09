@@ -717,3 +717,4 @@ export function validateBackupJson(rawText: string): {
 // PR #029: feat(state): add core definitions & types in storage.ts [part 1/6]
 // PR #030: feat(state): add primary logic & state handlers in storage.ts [part 2/6]
 // PR #031: feat(state): add edge cases, helpers & integration in storage.ts [part 3/6]
+// PR #032: feat(state): add UI bindings & interactions in storage.ts [part 4/6]
