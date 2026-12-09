@@ -528,3 +528,4 @@ export const QuotationsView: React.FC<QuotationsViewProps> = ({
     </div>
   );
 };
+// PR #082: feat(workspace): add core definitions & types in QuotationsView.tsx [part 1/4]
