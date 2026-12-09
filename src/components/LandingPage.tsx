@@ -905,3 +905,4 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   );
 };
 // PR #035: feat(ui): add core definitions & types in LandingPage.tsx [part 1/6]
+// PR #036: feat(ui): add primary logic & state handlers in LandingPage.tsx [part 2/6]
