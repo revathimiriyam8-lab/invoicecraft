@@ -601,3 +601,4 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
     </div>
   );
 };
+// PR #050: feat(workspace): add core definitions & types in ClientsView.tsx [part 1/5]
