@@ -904,3 +904,4 @@ export const LandingPage: React.FC<LandingPageProps> = ({
     </div>
   );
 };
+// PR #035: feat(ui): add core definitions & types in LandingPage.tsx [part 1/6]
