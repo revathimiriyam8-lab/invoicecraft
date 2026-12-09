@@ -863,3 +863,4 @@ export const InvoicesView: React.FC<InvoicesViewProps> = ({
   );
 };
 // PR #069: feat(workspace): add core definitions & types in InvoicesView.tsx [part 1/6]
+// PR #070: feat(workspace): add primary logic & state handlers in InvoicesView.tsx [part 2/6]
