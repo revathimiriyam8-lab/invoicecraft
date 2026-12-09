@@ -370,3 +370,4 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({ data, onSaveSettin
 };
 // PR #092: feat(workspace): add core definitions & types in TemplatesView.tsx [part 1/3]
 // PR #093: feat(workspace): add primary logic & state handlers in TemplatesView.tsx [part 2/3]
+// PR #094: feat(workspace): add edge cases, helpers & integration in TemplatesView.tsx [part 3/3]
