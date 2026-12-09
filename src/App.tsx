@@ -620,3 +620,4 @@ export default function App() {
 // PR #095: feat(app): add core definitions & types in App.tsx [part 1/5]
 // PR #096: feat(app): add primary logic & state handlers in App.tsx [part 2/5]
 // PR #097: feat(app): add edge cases, helpers & integration in App.tsx [part 3/5]
+// PR #098: feat(app): add UI bindings & interactions in App.tsx [part 4/5]
