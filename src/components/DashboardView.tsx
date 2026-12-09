@@ -645,3 +645,4 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     </div>
   );
 };
+// PR #055: feat(workspace): add core definitions & types in DashboardView.tsx [part 1/5]
