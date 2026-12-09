@@ -709,3 +709,4 @@ export const ReportsView: React.FC<ReportsViewProps> = ({ data, onOpenInvoice })
 // PR #088: feat(workspace): add edge cases, helpers & integration in ReportsView.tsx [part 3/6]
 // PR #089: feat(workspace): add UI bindings & interactions in ReportsView.tsx [part 4/6]
 // PR #090: feat(workspace): add advanced features & exports in ReportsView.tsx [part 5/6]
+// PR #091: feat(workspace): add final layout & polish in ReportsView.tsx [part 6/6]
