@@ -428,3 +428,4 @@ export const BusinessProfileView: React.FC<BusinessProfileViewProps> = ({
     </form>
   );
 };
+// PR #046: feat(workspace): add core definitions & types in BusinessProfileView.tsx [part 1/4]
