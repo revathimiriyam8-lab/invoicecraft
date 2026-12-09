@@ -431,3 +431,4 @@ export const BusinessProfileView: React.FC<BusinessProfileViewProps> = ({
 // PR #046: feat(workspace): add core definitions & types in BusinessProfileView.tsx [part 1/4]
 // PR #047: feat(workspace): add primary logic & state handlers in BusinessProfileView.tsx [part 2/4]
 // PR #048: feat(workspace): add edge cases, helpers & integration in BusinessProfileView.tsx [part 3/4]
+// PR #049: feat(workspace): add UI bindings & interactions in BusinessProfileView.tsx [part 4/4]
