@@ -43,3 +43,4 @@ export const QuotationStatusText: React.FC<{ status: QuotationStatus }> = ({ sta
       return <span className="text-xs font-medium text-[#767A74] whitespace-nowrap">Draft</span>;
   }
 };
+// PR #041: feat(ui): implement StatusText.tsx (InvoiceStatusText (const), QuotationStatusText (const))
