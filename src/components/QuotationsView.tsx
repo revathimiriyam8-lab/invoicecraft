@@ -531,3 +531,4 @@ export const QuotationsView: React.FC<QuotationsViewProps> = ({
 // PR #082: feat(workspace): add core definitions & types in QuotationsView.tsx [part 1/4]
 // PR #083: feat(workspace): add primary logic & state handlers in QuotationsView.tsx [part 2/4]
 // PR #084: feat(workspace): add edge cases, helpers & integration in QuotationsView.tsx [part 3/4]
+// PR #085: feat(workspace): add UI bindings & interactions in QuotationsView.tsx [part 4/4]
