@@ -649,3 +649,4 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 // PR #056: feat(workspace): add primary logic & state handlers in DashboardView.tsx [part 2/5]
 // PR #057: feat(workspace): add edge cases, helpers & integration in DashboardView.tsx [part 3/5]
 // PR #058: feat(workspace): add UI bindings & interactions in DashboardView.tsx [part 4/5]
+// PR #059: feat(workspace): add advanced features & exports in DashboardView.tsx [part 5/5]
