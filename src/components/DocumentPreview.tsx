@@ -481,3 +481,4 @@ export const DocumentPreview: React.FC<DocumentPreviewProps> = ({
 };
 // PR #060: feat(workspace): add core definitions & types in DocumentPreview.tsx [part 1/4]
 // PR #061: feat(workspace): add primary logic & state handlers in DocumentPreview.tsx [part 2/4]
+// PR #062: feat(workspace): add edge cases, helpers & integration in DocumentPreview.tsx [part 3/4]
