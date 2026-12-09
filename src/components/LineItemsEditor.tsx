@@ -340,3 +340,4 @@ export const LineItemsEditor: React.FC<LineItemsEditorProps> = ({
 };
 // PR #075: feat(workspace): add core definitions & types in LineItemsEditor.tsx [part 1/3]
 // PR #076: feat(workspace): add primary logic & state handlers in LineItemsEditor.tsx [part 2/3]
+// PR #077: feat(workspace): add edge cases, helpers & integration in LineItemsEditor.tsx [part 3/3]
