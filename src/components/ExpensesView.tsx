@@ -650,3 +650,4 @@ export const ExpensesView: React.FC<ExpensesViewProps> = ({
     </div>
   );
 };
+// PR #064: feat(workspace): add core definitions & types in ExpensesView.tsx [part 1/5]
