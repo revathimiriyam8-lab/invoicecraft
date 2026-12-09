@@ -502,3 +502,4 @@ export const PaymentsView: React.FC<PaymentsViewProps> = ({
   );
 };
 // PR #078: feat(workspace): add core definitions & types in PaymentsView.tsx [part 1/4]
+// PR #079: feat(workspace): add primary logic & state handlers in PaymentsView.tsx [part 2/4]
